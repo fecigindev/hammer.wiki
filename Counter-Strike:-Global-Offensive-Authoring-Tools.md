@@ -5,3 +5,5 @@ Contents<br>
 2 Downloading and Installation<br>
 3 What's included?<br>
 4 Where do I go from here?<br>
+Availability<br>
+CS: GO Authoring Tools tersedia secara gratis di Steam untuk semua Counter-Strike: pemilik Global Offensive yang menjalankan Windows.<br>
